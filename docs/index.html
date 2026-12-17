@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Pullstar</title>
+<meta name="description" content="A gravity-well physics puzzle: place wells, launch the orb, reach the goal.">
+<meta name="theme-color" content="#0a0d1c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Pullstar">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<style>
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; height:100%; background:#0a0d1c; color:#eef; overflow:hidden; overscroll-behavior:none;
+    font:15px/1.3 -apple-system,system-ui,"Segoe UI",sans-serif; -webkit-user-select:none; user-select:none; }
+  #root { position:fixed; inset:0; display:flex; flex-direction:column; padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left) }
+  #top { display:flex; align-items:center; gap:8px; padding:8px 10px }
+  #top .t { flex:1; text-align:center; font-weight:800 } #top .t small { display:block; font-weight:500; opacity:.65; font-size:12px }
+  #stage { flex:1; position:relative; min-height:0 }
+  canvas { position:absolute; left:50%; top:0; transform:translateX(-50%); touch-action:none; border-radius:14px }
+  #tip { flex:none; min-height:34px; padding:4px 14px 0; text-align:center; font-size:13px; opacity:.8 }
+  #bar { display:flex; gap:8px; padding:8px 10px 12px; flex:none; height:64px }
+  #top { flex:none; height:56px }
+  button { white-space:nowrap; font:700 15px -apple-system,system-ui,sans-serif; color:#eef; border:0; border-radius:12px; padding:11px 12px; background:rgba(255,255,255,.1); cursor:pointer }
+  button:active { transform:scale(.96) } button:disabled { opacity:.35 }
+  .sel { outline:2px solid #fff } .att { color:#b19bff } .rep { color:#ff7aa0 } .go { background:#4debff; color:#04202a } #bar .go { flex:1.4 }
+  #bar > button { flex:1 }
+  .ov { position:fixed; inset:0; background:rgba(6,8,18,.9); display:none; flex-direction:column; align-items:center; overflow:auto;
+    padding:calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 18px); z-index:5 }
+  .ov > :first-child { margin-top:auto } .ov > :last-child { margin-bottom:auto }
+  .ov h1 { font-size:40px; margin:0; letter-spacing:2px } .ov h2 { margin:18px 0 8px }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; width:100%; max-width:420px }
+  .lv { aspect-ratio:1; border-radius:14px; background:rgba(255,255,255,.08); display:flex; flex-direction:column; align-items:center; justify-content:center; font-weight:800; font-size:20px }
+  .lv small { font-size:11px; letter-spacing:1px; color:#ffdb59 } .lv.locked { opacity:.3 }
+  .wide { width:100%; max-width:420px; margin:6px 0; padding:14px } .muted { opacity:.65; font-size:13px; text-align:center }
+  .stars { font-size:40px; letter-spacing:6px; margin:10px 0 }
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="top"><button onclick="showMenu()">☰</button><div class="t" id="title"></div><button onclick="toggleHint()" id="hintb">💡</button></div>
+  <div id="stage"><canvas id="cv"></canvas></div>
+  <div id="tip"></div>
+  <div id="bar"></div>
+</div>
+<div class="ov" id="ov"></div>
+<script src="levels.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
