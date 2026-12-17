@@ -1,0 +1,8 @@
+*.xcodeproj/
+build/
+DerivedData/
+*.ipa
+Payload/
+tools/__pycache__/
+tools/sol.json
+.DS_Store

@@ -1,0 +1,70 @@
+name: Build unsigned IPA
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Verify level solutions with the Swift simulator
+        run: |
+          swiftc -O Pullstar/Game/Level.swift Pullstar/Game/Simulator.swift tools/verify/main.swift -o /tmp/verify
+          /tmp/verify Pullstar/Resources/levels.json
+
+      - name: Generate Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: Build (unsigned, sideload flavour)
+        run: |
+          xcodebuild build \
+            -project Pullstar.xcodeproj \
+            -scheme Pullstar \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build -quiet \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS='$(inherited) SIDELOAD_BUILD' \
+            CURRENT_PROJECT_VERSION=${{ github.run_number }}
+
+      - name: Package IPA
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/Pullstar.app Payload/
+          zip -qry Pullstar.ipa Payload
+          ls -lh Pullstar.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Pullstar-ipa
+          path: Pullstar.ipa
+
+      - name: Publish rolling "latest" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest Pullstar.ipa \
+            --prerelease \
+            --title "Pullstar latest (build ${{ github.run_number }})" \
+            --notes "Unsigned build of ${GITHUB_SHA::7} for Sideloadly. Tester unlock: Settings, tap Version 7 times."

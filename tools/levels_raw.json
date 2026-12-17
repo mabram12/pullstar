@@ -1,0 +1,1260 @@
+[
+ {
+  "id": 1,
+  "name": "First Pull",
+  "pack": 0,
+  "spawn": [
+   80,
+   620
+  ],
+  "vel": [
+   120,
+   0
+  ],
+  "goal": [
+   310,
+   330
+  ],
+  "sparks": [
+   [
+    190,
+    560
+   ],
+   [
+    290,
+    430
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [],
+  "spikes": [],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": "Drag a well onto the board, then tap Launch. Wells pull the orb toward them."
+ },
+ {
+  "id": 2,
+  "name": "Overhang",
+  "pack": 0,
+  "spawn": [
+   320,
+   640
+  ],
+  "vel": [
+   -60,
+   0
+  ],
+  "goal": [
+   80,
+   200
+  ],
+  "sparks": [
+   [
+    250,
+    450
+   ],
+   [
+    110,
+    330
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [
+   [
+    150,
+    350,
+    400,
+    310
+   ]
+  ],
+  "spikes": [],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": "Pull the orb around the ledge."
+ },
+ {
+  "id": 3,
+  "name": "Push Off",
+  "pack": 0,
+  "spawn": [
+   200,
+   650
+  ],
+  "vel": [
+   0,
+   0
+  ],
+  "goal": [
+   330,
+   130
+  ],
+  "sparks": [
+   [
+    230,
+    420
+   ],
+   [
+    310,
+    260
+   ]
+  ],
+  "attract": 0,
+  "repel": 1,
+  "walls": [],
+  "spikes": [
+   [
+    110,
+    260,
+    290,
+    260
+   ]
+  ],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": "Red wells push the orb away."
+ },
+ {
+  "id": 4,
+  "name": "Spring Step",
+  "pack": 0,
+  "spawn": [
+   60,
+   640
+  ],
+  "vel": [
+   30,
+   0
+  ],
+  "goal": [
+   320,
+   520
+  ],
+  "sparks": [
+   [
+    80,
+    300
+   ],
+   [
+    230,
+    460
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [],
+  "spikes": [],
+  "pads": [
+   [
+    20,
+    120,
+    170,
+    70
+   ]
+  ],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": "Green pads launch the orb."
+ },
+ {
+  "id": 5,
+  "name": "Ping",
+  "pack": 0,
+  "spawn": [
+   200,
+   660
+  ],
+  "vel": [
+   0,
+   0
+  ],
+  "goal": [
+   70,
+   170
+  ],
+  "sparks": [
+   [
+    80,
+    495
+   ],
+   [
+    27,
+    338
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [],
+  "spikes": [
+   [
+    140,
+    60,
+    400,
+    60
+   ]
+  ],
+  "pads": [],
+  "bumpers": [
+   [
+    200,
+    420,
+    32
+   ]
+  ],
+  "fixed": [],
+  "noplace": [],
+  "tip": "Bumpers kick the orb hard."
+ },
+ {
+  "id": 6,
+  "name": "Switchback",
+  "pack": 0,
+  "spawn": [
+   40,
+   640
+  ],
+  "vel": [
+   150,
+   0
+  ],
+  "goal": [
+   70,
+   190
+  ],
+  "sparks": [
+   [
+    312,
+    460
+   ],
+   [
+    295,
+    328
+   ]
+  ],
+  "attract": 2,
+  "repel": 0,
+  "walls": [
+   [
+    0,
+    480,
+    260,
+    480
+   ],
+   [
+    140,
+    300,
+    400,
+    300
+   ]
+  ],
+  "spikes": [],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": "Two wells this time."
+ },
+ {
+  "id": 7,
+  "name": "Keep Out",
+  "pack": 0,
+  "spawn": [
+   200,
+   660
+  ],
+  "vel": [
+   0,
+   0
+  ],
+  "goal": [
+   340,
+   120
+  ],
+  "sparks": [
+   [
+    257,
+    463
+   ],
+   [
+    307,
+    289
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [],
+  "spikes": [
+   [
+    150,
+    80,
+    260,
+    80
+   ]
+  ],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [
+   [
+    220,
+    150,
+    180,
+    420
+   ]
+  ],
+  "tip": "You can't place wells in hatched zones."
+ },
+ {
+  "id": 8,
+  "name": "Fixed Star",
+  "pack": 0,
+  "spawn": [
+   60,
+   660
+  ],
+  "vel": [
+   80,
+   0
+  ],
+  "goal": [
+   340,
+   160
+  ],
+  "sparks": [
+   [
+    200,
+    560
+   ],
+   [
+    330,
+    330
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [],
+  "spikes": [],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [
+   [
+    200,
+    380,
+    -1
+   ]
+  ],
+  "noplace": [],
+  "tip": "Some wells are part of the level."
+ },
+ {
+  "id": 9,
+  "name": "Needle",
+  "pack": 0,
+  "spawn": [
+   200,
+   660
+  ],
+  "vel": [
+   0,
+   0
+  ],
+  "goal": [
+   200,
+   60
+  ],
+  "sparks": [
+   [
+    36,
+    515
+   ],
+   [
+    106,
+    271
+   ]
+  ],
+  "attract": 1,
+  "repel": 1,
+  "walls": [
+   [
+    130,
+    130,
+    130,
+    30
+   ],
+   [
+    270,
+    130,
+    270,
+    30
+   ]
+  ],
+  "spikes": [
+   [
+    110,
+    360,
+    290,
+    360
+   ]
+  ],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 10,
+  "name": "Ricochet",
+  "pack": 0,
+  "spawn": [
+   60,
+   670
+  ],
+  "vel": [
+   90,
+   0
+  ],
+  "goal": [
+   340,
+   90
+  ],
+  "sparks": [
+   [
+    154,
+    432
+   ],
+   [
+    325,
+    269
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [],
+  "spikes": [
+   [
+    0,
+    40,
+    280,
+    40
+   ]
+  ],
+  "pads": [],
+  "bumpers": [
+   [
+    120,
+    420,
+    26
+   ],
+   [
+    260,
+    420,
+    26
+   ],
+   [
+    190,
+    260,
+    26
+   ]
+  ],
+  "fixed": [],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 11,
+  "name": "Slingshot",
+  "pack": 0,
+  "spawn": [
+   200,
+   660
+  ],
+  "vel": [
+   0,
+   0
+  ],
+  "goal": [
+   330,
+   520
+  ],
+  "sparks": [
+   [
+    204,
+    294
+   ],
+   [
+    307,
+    592
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [],
+  "spikes": [
+   [
+    0,
+    40,
+    400,
+    40
+   ]
+  ],
+  "pads": [],
+  "bumpers": [
+   [
+    200,
+    250,
+    30
+   ]
+  ],
+  "fixed": [],
+  "noplace": [],
+  "tip": "Use the bumper as a slingshot."
+ },
+ {
+  "id": 12,
+  "name": "Lantern",
+  "pack": 0,
+  "spawn": [
+   50,
+   660
+  ],
+  "vel": [
+   100,
+   0
+  ],
+  "goal": [
+   350,
+   80
+  ],
+  "sparks": [
+   [
+    200,
+    600
+   ],
+   [
+    130,
+    230
+   ]
+  ],
+  "attract": 2,
+  "repel": 1,
+  "walls": [
+   [
+    0,
+    520,
+    300,
+    520
+   ],
+   [
+    100,
+    380,
+    400,
+    380
+   ],
+   [
+    0,
+    220,
+    300,
+    220
+   ]
+  ],
+  "spikes": [
+   [
+    330,
+    470,
+    400,
+    470
+   ]
+  ],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 13,
+  "name": "Undertow",
+  "pack": 1,
+  "spawn": [
+   350,
+   660
+  ],
+  "vel": [
+   -40,
+   0
+  ],
+  "goal": [
+   60,
+   520
+  ],
+  "sparks": [
+   [
+    268,
+    554
+   ],
+   [
+    172,
+    480
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [
+   [
+    0,
+    470,
+    200,
+    470
+   ]
+  ],
+  "spikes": [],
+  "pads": [
+   [
+    140,
+    90,
+    300,
+    60
+   ]
+  ],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 14,
+  "name": "Crossfire",
+  "pack": 1,
+  "spawn": [
+   200,
+   660
+  ],
+  "vel": [
+   0,
+   0
+  ],
+  "goal": [
+   200,
+   80
+  ],
+  "sparks": [
+   [
+    130,
+    450
+   ],
+   [
+    131,
+    250
+   ]
+  ],
+  "attract": 1,
+  "repel": 1,
+  "walls": [],
+  "spikes": [
+   [
+    150,
+    300,
+    250,
+    300
+   ]
+  ],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [
+   [
+    90,
+    500,
+    -1
+   ],
+   [
+    310,
+    500,
+    -1
+   ]
+  ],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 15,
+  "name": "Cradle",
+  "pack": 1,
+  "spawn": [
+   40,
+   660
+  ],
+  "vel": [
+   60,
+   0
+  ],
+  "goal": [
+   360,
+   660
+  ],
+  "sparks": [
+   [
+    200,
+    150
+   ],
+   [
+    290,
+    420
+   ]
+  ],
+  "attract": 2,
+  "repel": 0,
+  "walls": [
+   [
+    200,
+    700,
+    200,
+    260
+   ]
+  ],
+  "spikes": [],
+  "pads": [
+   [
+    0,
+    60,
+    400,
+    60
+   ]
+  ],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": "Go under the divider and climb back up."
+ },
+ {
+  "id": 16,
+  "name": "Pinball",
+  "pack": 1,
+  "spawn": [
+   200,
+   670
+  ],
+  "vel": [
+   0,
+   0
+  ],
+  "goal": [
+   60,
+   620
+  ],
+  "sparks": [
+   [
+    195,
+    688
+   ],
+   [
+    132,
+    611
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [],
+  "spikes": [
+   [
+    0,
+    30,
+    400,
+    30
+   ]
+  ],
+  "pads": [],
+  "bumpers": [
+   [
+    200,
+    520,
+    24
+   ],
+   [
+    140,
+    360,
+    24
+   ],
+   [
+    270,
+    220,
+    24
+   ],
+   [
+    100,
+    120,
+    24
+   ]
+  ],
+  "fixed": [],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 17,
+  "name": "Narrows",
+  "pack": 1,
+  "spawn": [
+   40,
+   660
+  ],
+  "vel": [
+   120,
+   0
+  ],
+  "goal": [
+   330,
+   80
+  ],
+  "sparks": [
+   [
+    371,
+    436
+   ],
+   [
+    132,
+    270
+   ]
+  ],
+  "attract": 2,
+  "repel": 1,
+  "walls": [
+   [
+    0,
+    450,
+    300,
+    450
+   ],
+   [
+    100,
+    260,
+    400,
+    260
+   ]
+  ],
+  "spikes": [],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 18,
+  "name": "No Man's Land",
+  "pack": 1,
+  "spawn": [
+   360,
+   640
+  ],
+  "vel": [
+   -150,
+   0
+  ],
+  "goal": [
+   330,
+   190
+  ],
+  "sparks": [
+   [
+    60,
+    380
+   ],
+   [
+    330,
+    330
+   ]
+  ],
+  "attract": 2,
+  "repel": 0,
+  "walls": [
+   [
+    140,
+    480,
+    400,
+    480
+   ],
+   [
+    0,
+    300,
+    260,
+    300
+   ]
+  ],
+  "spikes": [
+   [
+    0,
+    40,
+    400,
+    40
+   ]
+  ],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [
+   [
+    100,
+    0,
+    200,
+    700
+   ]
+  ],
+  "tip": ""
+ },
+ {
+  "id": 19,
+  "name": "Orbit",
+  "pack": 1,
+  "spawn": [
+   200,
+   640
+  ],
+  "vel": [
+   260,
+   0
+  ],
+  "goal": [
+   200,
+   380
+  ],
+  "sparks": [
+   [
+    362,
+    573
+   ],
+   [
+    287,
+    495
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [],
+  "spikes": [
+   [
+    0,
+    150,
+    400,
+    150
+   ]
+  ],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [
+   [
+    150,
+    330,
+    100,
+    100
+   ]
+  ],
+  "tip": "Loop around before landing."
+ },
+ {
+  "id": 20,
+  "name": "Trampoline",
+  "pack": 1,
+  "spawn": [
+   360,
+   660
+  ],
+  "vel": [
+   -30,
+   0
+  ],
+  "goal": [
+   60,
+   640
+  ],
+  "sparks": [
+   [
+    273,
+    160
+   ],
+   [
+    23,
+    350
+   ]
+  ],
+  "attract": 1,
+  "repel": 0,
+  "walls": [
+   [
+    140,
+    700,
+    140,
+    450
+   ]
+  ],
+  "spikes": [],
+  "pads": [
+   [
+    240,
+    60,
+    400,
+    100
+   ],
+   [
+    0,
+    120,
+    140,
+    60
+   ]
+  ],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 21,
+  "name": "Repulse",
+  "pack": 1,
+  "spawn": [
+   60,
+   660
+  ],
+  "vel": [
+   70,
+   0
+  ],
+  "goal": [
+   340,
+   660
+  ],
+  "sparks": [
+   [
+    200,
+    300
+   ],
+   [
+    340,
+    420
+   ]
+  ],
+  "attract": 0,
+  "repel": 2,
+  "walls": [
+   [
+    200,
+    700,
+    200,
+    380
+   ]
+  ],
+  "spikes": [],
+  "pads": [
+   [
+    120,
+    40,
+    280,
+    40
+   ]
+  ],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 22,
+  "name": "Gauntlet",
+  "pack": 1,
+  "spawn": [
+   40,
+   670
+  ],
+  "vel": [
+   140,
+   0
+  ],
+  "goal": [
+   360,
+   80
+  ],
+  "sparks": [
+   [
+    330,
+    580
+   ],
+   [
+    60,
+    300
+   ]
+  ],
+  "attract": 2,
+  "repel": 1,
+  "walls": [
+   [
+    0,
+    520,
+    300,
+    520
+   ],
+   [
+    100,
+    360,
+    400,
+    360
+   ],
+   [
+    0,
+    200,
+    300,
+    200
+   ]
+  ],
+  "spikes": [
+   [
+    100,
+    522,
+    200,
+    522
+   ],
+   [
+    200,
+    358,
+    300,
+    358
+   ]
+  ],
+  "pads": [],
+  "bumpers": [
+   [
+    340,
+    440,
+    20
+   ]
+  ],
+  "fixed": [],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 23,
+  "name": "Black Bloom",
+  "pack": 1,
+  "spawn": [
+   200,
+   670
+  ],
+  "vel": [
+   0,
+   0
+  ],
+  "goal": [
+   200,
+   60
+  ],
+  "sparks": [
+   [
+    24,
+    496
+   ],
+   [
+    100,
+    256
+   ]
+  ],
+  "attract": 1,
+  "repel": 2,
+  "walls": [],
+  "spikes": [
+   [
+    130,
+    250,
+    270,
+    250
+   ]
+  ],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [
+   [
+    200,
+    380,
+    1
+   ]
+  ],
+  "noplace": [],
+  "tip": ""
+ },
+ {
+  "id": 24,
+  "name": "Pullstar",
+  "pack": 1,
+  "spawn": [
+   40,
+   670
+  ],
+  "vel": [
+   160,
+   0
+  ],
+  "goal": [
+   200,
+   360
+  ],
+  "sparks": [
+   [
+    266,
+    448
+   ],
+   [
+    157,
+    337
+   ]
+  ],
+  "attract": 2,
+  "repel": 1,
+  "walls": [
+   [
+    120,
+    420,
+    280,
+    420
+   ],
+   [
+    120,
+    300,
+    280,
+    300
+   ],
+   [
+    120,
+    420,
+    120,
+    330
+   ],
+   [
+    280,
+    420,
+    280,
+    330
+   ]
+  ],
+  "spikes": [
+   [
+    0,
+    40,
+    400,
+    40
+   ]
+  ],
+  "pads": [],
+  "bumpers": [],
+  "fixed": [],
+  "noplace": [],
+  "tip": "The final box. Get inside."
+ }
+]
